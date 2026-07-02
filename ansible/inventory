@@ -1,0 +1,8 @@
+[master]
+localhost ansible_connection=local
+
+[agent]
+build-agent ansible_host=172.31.8.193 ansible_user=ubuntu
+
+[kubernetes]
+kube-server ansible_host=172.31.1.166 ansible_user=ubuntu
